@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Codex 入门案例学习计划</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-copy">
+        <p class="eyebrow">Codex Practice Studio</p>
+        <h1>Codex 入门案例学习计划</h1>
+        <p>用 28 天的具体练习，熟悉 Codex 工作环境窗口、代码协作、浏览器验证、GitHub、文档表格和自定义技能。</p>
+      </div>
+      <div class="progress-panel" aria-label="学习进度">
+        <span id="progress-count">0 / 28</span>
+        <strong id="progress-percent">0%</strong>
+        <div class="progress-track"><i id="progress-fill"></i></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="control-band" aria-label="学习控制">
+        <div class="today-card">
+          <span>今日建议</span>
+          <strong id="today-title">准备中</strong>
+          <p id="today-focus">打开一个项目，从观察 Codex 如何读代码开始。</p>
+        </div>
+        <div class="toolbar" role="group" aria-label="筛选案例">
+          <button class="filter-btn active" type="button" data-filter="all">全部</button>
+          <button class="filter-btn" type="button" data-filter="workspace">工作环境</button>
+          <button class="filter-btn" type="button" data-filter="coding">代码</button>
+          <button class="filter-btn" type="button" data-filter="review">审查</button>
+          <button class="filter-btn" type="button" data-filter="browser">浏览器</button>
+          <button class="filter-btn" type="button" data-filter="skills">技能</button>
+          <button class="filter-btn" type="button" data-filter="github">GitHub</button>
+        </div>
+      </section>
+
+      <section class="overview-grid" aria-label="主要能力地图">
+        <article>
+          <b>工作环境窗口</b>
+          <p>学会看 Codex 的聊天区、终端输出、文件改动、浏览器预览、权限请求和最终交付信息。</p>
+        </article>
+        <article>
+          <b>结对编码</b>
+          <p>让 Codex 读项目、定位 bug、实现小功能、跑测试，并用最小改动完成任务。</p>
+        </article>
+        <article>
+          <b>专项技能</b>
+          <p>练习网页、文档、PDF、表格、演示文稿、图片生成、GitHub PR 和自动化等典型任务。</p>
+        </article>
+        <article>
+          <b>表达需求</b>
+          <p>把“帮我看看”升级成包含目标、限制、验证方式和交付物的高质量 Codex 指令。</p>
+        </article>
+      </section>
+
+      <section class="layout">
+        <aside class="sidebar" aria-label="学习周计划">
+          <h2>四周路径</h2>
+          <nav id="week-nav"></nav>
+          <div class="prompt-box">
+            <h3>每日通用指令</h3>
+            <p>今天我想练习 Codex 的一个能力：____。请先说明你会观察哪些文件或工具，然后直接完成一个小案例。完成后告诉我你用了哪些能力、我下次该怎么更好地下指令、还能怎样进阶。</p>
+          </div>
+        </aside>
+
+        <section class="day-list" aria-label="每日案例">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Daily Cases</p>
+              <h2>每天一个可操作案例</h2>
+            </div>
+            <button id="reset-progress" class="ghost-btn" type="button">重置进度</button>
+          </div>
+          <div id="cases"></div>
+        </section>
+      </section>
+
+      <section class="cheatsheet" aria-label="提示词速查">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Prompt Patterns</p>
+            <h2>高频提示词模板</h2>
+          </div>
+        </div>
+        <div class="template-grid" id="templates"></div>
+      </section>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
